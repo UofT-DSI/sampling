@@ -40,16 +40,16 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `3`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The main purpose of the survey is to quantify the influence of age on music taste based on correlations between age and perceptions of popular music. To quantify the differences, this survey aims at comparing music taste among different people of different ages, and comparing the same individual at different ages during their lifetime. 
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+The survey method will be divided into two different segments.
 ```
 
 Your 5-10 question survey:
@@ -71,7 +71,56 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type
+First phase: Household (from 2021 Census of Population)
+Second phase: Person
+
+2. Sample size
+80,000 individuals (60,000 regular sample, 20,000 oversample.)
+
+3. Target population
+All persons 15 years of age and older in Canada, excluding Yukon, Northwest Territories and Nunavut, full-time residents of institutions, and residents of First Nations reserves. 
+
+4. Sampling frame
+
+
+
+5. Survey mode(s) 
+
+Cross-sectional design:
+
+First phase: 1 in 4 households are systematically selected across Canada to complet the long-form questionnaire.
+
+Second phase:
+
+
+
+6. Timeline
+Survey data  
+
+7. Response rate
+
+Overall response rate was 40.9% (42.2% for regular sample, 37.1% for the oversample.)
+
+8. Weights
+
+9. Data processing
+
+10. Cleaning, imputation, etc
+
+11. Sources of error
+
+Non-sampling error: 
+- Imperfect coverage (differences between target and surveyed population)
+- Non-responses (from several stages in the survey)
+- Response errors and processing errors
+
+12. Limitations, known biases, etc
+- Persons without good contact information are excluded from the surveyed population.
+- Volunteers
+
+13. Link to documentation and any additional sources used
+
 ```
 
 ## Rubric
