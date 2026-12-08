@@ -72,41 +72,56 @@ Identify and describe survey features:
 
 ```
 1. Sample type
-First phase: Household (from 2021 Census of Population)
-Second phase: Person
+
+The study conducted a multi-step, cross-sectional design, where the record within the survey frame was first stratified by geographic areas within its province, then a simple random sample without replacement of records was selected in each stratum. 
+
+To address difficulties in reaching volunteers due to relatively low prevalence in the population, rejective sampling was used for the sampling design: a portion of the non-volunteers is rejected with a given probability to allocate more time and effort to find the population of interest (e.g. volunteers). The rejection rate varies by province, ranging from 0% - 50%.
+
+Newfoundland, New Brunswick – 25%
+Prince Edward Island – 0%
+Nova Scotia – 20%
+Quebec – 50%
+Ontario – 40%
+Manitoba, Saskatchewan – 0%
+Alberta – 20%
+British Columbia – 30%
 
 2. Sample size
-80,000 individuals (60,000 regular sample, 20,000 oversample.)
+The target sample size was 20,000 (excluding 'rejected' respondents). The actual record of respondents was 16,149 (excluding 'rejected' respondents) out of the 19,857 usable responses.
 
 3. Target population
 All persons 15 years of age and older in Canada, excluding Yukon, Northwest Territories and Nunavut, full-time residents of institutions, and residents of First Nations reserves. 
 
 4. Sampling frame
+The sampling frame was created using two components: the lists of active telephone numbers available to Statistics Canada from different soruces (i.e. Census of Population, administrative data files, billing files), and the address register that contains listing of all dwellings within the ten provinces.
 
-
+The address register was used to group all telephone numbers associated wit the same valid address (household). For a household with multiple sorted phone numbers (landline first, cell last), the first number was considered best chosen for reaching the household.
 
 5. Survey mode(s) 
 
-Cross-sectional design:
+The survey was conducted in the form of self-completed electronic questionnaires and computer-assisted telephone interviews. 
 
-First phase: 1 in 4 households are systematically selected across Canada to complet the long-form questionnaire.
-
-Second phase:
-
-
+The telephone interviews were run in 5 regional offices (Halifax, Sherbrooke, Stugeon falls, Winnipeg and Edmonton.) The interviews were conducted in English or French.
 
 6. Timeline
-Survey data  
+
+A pilot test of the questionnaire and online test were first conducted from February 19, 2018 to March 30, 2018. The reported data were collected from September 4th to December 28th, 2018. The reference period was the 12 months before the interview.
 
 7. Response rate
 
-Overall response rate was 40.9% (42.2% for regular sample, 37.1% for the oversample.)
+Overall response rate was 41.9% (42.2% for regular sample, 37.1% for the oversample.)
 
 8. Weights
 
+Within each stratum, each record has an equal probability of selection. The initial weight is the adjusted probability of selection.
+
 9. Data processing
 
+Duplicate, out-of-scope (e.g. phone numbers associated with businesses, institutions) and non-response records were excluded.
+
 10. Cleaning, imputation, etc
+
+
 
 11. Sources of error
 
@@ -116,10 +131,15 @@ Non-sampling error:
 - Response errors and processing errors
 
 12. Limitations, known biases, etc
-- Persons without good contact information are excluded from the surveyed population.
-- Volunteers
+- Persons without good contact information (in this case, households without telephones) are excluded from the surveyed population.
 
 13. Link to documentation and any additional sources used
+
+The public microdata files are found and downloaded from government webpage on General Social Survey linked below:
+https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm
+
+The data and guide can be downloaded using the link below:
+https://www150.statcan.gc.ca/n1/pub/45-25-0001/cat5/c33_2018.zip
 
 ```
 
