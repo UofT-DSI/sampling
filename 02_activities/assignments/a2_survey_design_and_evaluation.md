@@ -44,26 +44,67 @@ The number of your chosen topic: `3`
 
 Describe the purpose of your survey:
 ```
-The main purpose of the survey is to quantify the influence of age on music taste based on correlations between age and perceptions of popular music. To quantify the differences, this survey aims at comparing music taste among different people of different ages, and comparing the same individual at different ages during their lifetime. 
+The main purpose of the survey is to quantify the relationship between age on music taste based on correlations between age and perceptions of popular music. The combined results help separate the effect of aging from the effect of generational culture/environment where they grew up in, and the results will culminate into an academic paper on age and music taste. To quantify the differences, this survey aims at comparing current music taste among respondents of different ages, and comparing each respondent's current views with views at their younger age. 
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-The survey method will be divided into two different segments.
+The survey method will be divided into two different segments. The first survey segment is cross-sectional, comparing people of different ages, all surveyed at the same time. The latter survey segment compares results from the same person at different ages. 
+
+Constrained by length of study, the survey implements retrospective-based questions to determine music tastes at earlier lifetimes. (An alternative method would be to conduct a panel design, where the survey is conducted on the same respondents again in later waves. This provides a stronger evidence at the cost of time.)
+
+Target population: 
+Persons aged 18 years or older living in the Greater Toronto Area (GTA).
+
+Sampling frame: 
+A list of residential addresses in the GTA.
+
+Sampling unit: 
+A household (based on address)
+
+Observational unit:
+One person aged 18 or older in the household, where the 
+
+Sampling Strategy:
+To allow fair representation of music taste across different ages in GTA, this study employs a stratified, simple random sampling method, where the list is first divided into 5 age groups (18-24, 25-34, 45-54, 55-65, 65+), then within each stratum with list of addresses, randomly sample 30% of the straum with equal probability.
+
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. In what year were you born? 
+(Input integer for year OR drop-down menu to select year of birth)
+
+2. In the past month, how many hours per week do you spend listening to music on average? (Choose one only.)
+None / <1 hour / 1-5 hours / 6-10 hours / 11-15 hours / 15-20 hours / >20 hours 
+
+3. How often do you listen to music that is currently popular (for example, songs on today's top charts or "Top streaming playlists)?
+Never / Rarely / Sometimes / Often / Very often
+
+4. Please indicate your opinion with the following statement: "Most popular music released today is enjoyable to listen to."
+Strongly disagree / Disagree / Neutral / Agree / Strongly Agree
+
+5. How much do you like popular music from each decade? (Please select one best answer for each decade.)
+
+| Decade | Strongly dislike | Dislike | Neutral | Like | Strongly Like | Not Familiar |
+| ------ | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
+| 1970s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
+| 1980s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
+| 1990s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
+| 2000s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
+| 2010s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
+| 2020s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
+
+6. Consider when you were in high school years (around ages 14-18). How often did you listen to music that was popular at that time?
+Never / Rarely / Sometimes / Often / Very often
+
+7. Comparing your high school years to now, How do you feel about popular music in general today?
+Much worse / Slightly worse / About the same / Somewhat better / Much Better
+
+8. How do you most often discover new music?
+Radio / Social media (e.g. Facebook, X/Twitter, TikTok, Instagram) / Friends or family / Shows on TV or streaming platforms (e.g. Netflix, Disney+, Crave) / Movies and movie trailers / I rarely discover new music / Other: ____
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -87,12 +128,15 @@ Alberta – 20%
 British Columbia – 30%
 
 2. Sample size
+
 The target sample size was 20,000 (excluding 'rejected' respondents). The actual record of respondents was 16,149 (excluding 'rejected' respondents) out of the 19,857 usable responses.
 
 3. Target population
+
 All persons 15 years of age and older in Canada, excluding Yukon, Northwest Territories and Nunavut, full-time residents of institutions, and residents of First Nations reserves. 
 
 4. Sampling frame
+
 The sampling frame was created using two components: the lists of active telephone numbers available to Statistics Canada from different soruces (i.e. Census of Population, administrative data files, billing files), and the address register that contains listing of all dwellings within the ten provinces.
 
 The address register was used to group all telephone numbers associated wit the same valid address (household). For a household with multiple sorted phone numbers (landline first, cell last), the first number was considered best chosen for reaching the household.
@@ -113,25 +157,51 @@ Overall response rate was 41.9% (42.2% for regular sample, 37.1% for the oversam
 
 8. Weights
 
-Within each stratum, each record has an equal probability of selection. The initial weight is the adjusted probability of selection.
+Across different strata, the initial weight of the record was the inverse of probability of selection, where the probability equals the random sampled count from selected statum divided by the total count in selected stratum. The weight is also adjusted for households with multiple phone numbers. Out-of-scope records are removed from the weighing process. 
+
+A three-stage non-response adjustment was applied to the weight: adjustments were first made to household with no auxillary information available, independent within each stratum. Then, adjustments were made for non-response with auxillary information from sources available to Statistics Canada. Finally, adjustments were made for partial non-response, where households filled partial auxillary information through the questionnaire, which was used to model propensity to respond. The report refer to this non-response factor as "Factor 1".
+
+Each person is weighted by household weight x non-response factor (Factor 1) x number of household members (aged above 15+). A rejective-sampling factor is applied to non-volunteers who were not screened out based on stratum and age group. The factor is the proportion of sum of weights for non-volunteer respondents within each stratum/age-group divided by sum of weights for non-volunteer respondents that are not 'rejected' in each stratum/age-group.
+
+Additional adjustment of person weights to external totals were performed based on a ranking ratio to match stratum populations, income distribution and province-age-sex groups. The income distribution from 2017 Canadian Income survey was references was used.
+
+The final person weight is reported after all the weight adjustments are applied.
 
 9. Data processing
 
+A data-capture program was used to check and validate questionnaire answers, had built in edits, and automatically followed the flow of questionnaire. Data were encrypted and transmitted to Ottawa digitally. 
+
+Write-in responses were coded into existing categories where a match was possible, grouped into new categories or left in "other-specify" if a match with an existing category was rare or not possible. The code followed standard classification systems used by the General Social Survey and Statistics Canda's harmontized content program. The volunteering/giving organizations were coded based on International Classification of Nonprofit Ogranizations (ICNPO).
+
 Duplicate, out-of-scope (e.g. phone numbers associated with businesses, institutions) and non-response records were excluded.
+
+Flow editing was carried out by a top-down strategy of checking whether the given question was considered 'on path'. The current question was coded with 6 as valid skip or 9 for unstated responses.
+
+Derived variables were created by combining items on teh questionnaire to facilitate data analysis.
+
+To protect privacy, some variables were suppressed or capped, categories were collapsed, and donation amounts were perturbed/rounded.
 
 10. Cleaning, imputation, etc
 
+A small number of records (with missing/incorrect information) were corrected deterministically. Mainly, donor records were used to perform imputations, where the nearst donor was picked by a score function. Ties are broken at random. The imputation was performed in 9 different steps, including a step from personal and family income, 3 steps for formal volunteering hours, 2 steps for informal volunteering hours, and 3 steps for donations and solicitation methods.
 
+The reported imputation statistics are shown below:
+
+Personal income                     18.1%
+Family income                       18.3%
+Hours for the organization 1        2.5%
+Hours for the organization 2        1.3%
+Hours for the organization 3        0.7%
+Donation methods                    18.3%
+Extra donations                     12.2%
 
 11. Sources of error
 
-Non-sampling error: 
-- Imperfect coverage (differences between target and surveyed population)
-- Non-responses (from several stages in the survey)
-- Response errors and processing errors
+Non-sampling error included imperfect coverage (differences between target and surveyed population), non-responses (from several stages in the survey), response errors and processing errors.
 
 12. Limitations, known biases, etc
-- Persons without good contact information (in this case, households without telephones) are excluded from the surveyed population.
+
+Persons without good contact information (in this case, households without telephones) are excluded from the surveyed population.
 
 13. Link to documentation and any additional sources used
 
