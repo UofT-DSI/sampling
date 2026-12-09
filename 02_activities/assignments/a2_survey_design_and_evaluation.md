@@ -63,11 +63,10 @@ Sampling unit:
 A household (based on address)
 
 Observational unit:
-One person aged 18 or older in the household, where the 
+One person aged 18 or older in the household, where the adult is chosen based on "next birthday" method. (i.e. the designated respondent is the person whose birthday comes next.)
 
 Sampling Strategy:
-To allow fair representation of music taste across different ages in GTA, this study employs a stratified, simple random sampling method, where the list is first divided into 5 age groups (18-24, 25-34, 45-54, 55-65, 65+), then within each stratum with list of addresses, randomly sample 30% of the straum with equal probability.
-
+To allow fair representation of music taste across different ages in GTA, this study employs a stratified, simple random sampling method, where the list is first divided into 5 age groups (18-24, 25-34, 45-54, 55-65, 65+), then within each stratum with list of addresses, perform simple random sampling for 30% of the total count in straum.
 
 ```
 
@@ -102,8 +101,8 @@ Never / Rarely / Sometimes / Often / Very often
 7. Comparing your high school years to now, How do you feel about popular music in general today?
 Much worse / Slightly worse / About the same / Somewhat better / Much Better
 
-8. How do you most often discover new music?
-Radio / Social media (e.g. Facebook, X/Twitter, TikTok, Instagram) / Friends or family / Shows on TV or streaming platforms (e.g. Netflix, Disney+, Crave) / Movies and movie trailers / I rarely discover new music / Other: ____
+8. How do you most often discover new music? (Please select one best answer.)
+Radio / Social media (e.g. Facebook, X/Twitter, TikTok, Instagram) / Friends or family / Shows on TV or streaming platforms (e.g. Netflix, Disney+, Crave) / Movies or movie trailers / Shopping malls or Grocery stores / I rarely discover new music / Other: ____
 
 ```
 
