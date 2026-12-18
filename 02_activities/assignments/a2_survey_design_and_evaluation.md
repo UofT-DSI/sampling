@@ -49,7 +49,7 @@ The main purpose of the survey is to quantify the relationship between age on mu
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-The survey method will be divided into two different segments. The first survey segment is cross-sectional, comparing people of different ages, all surveyed at the same time. The latter survey segment compares results from the same person at different ages. 
+The survey method will be divided into two different segments. The first survey segment is cross-sectional, targeted at comparing results from people of different ages. The latter survey segment compares music taste results from the same person at their earlier ages. The survey will be distributed by mail to ensure proper coverage across different generations. Respondents have the choice of submitting their answers by completing electronic survey (with unique link/QR code, one submission permitted only), or by mailing responses back to indicated return address for data collection. 
 
 Constrained by length of study, the survey implements retrospective-based questions to determine music tastes at earlier lifetimes. (An alternative method would be to conduct a panel design, where the survey is conducted on the same respondents again in later waves. This provides a stronger evidence at the cost of time.)
 
@@ -57,7 +57,7 @@ Target population:
 Persons aged 18 years or older living in the Greater Toronto Area (GTA).
 
 Sampling frame: 
-A list of residential addresses in the GTA.
+A list of residential addresses in the GTA, updated since 2026. 
 
 Sampling unit: 
 A household (based on address)
@@ -66,14 +66,17 @@ Observational unit:
 One person aged 18 or older in the household, where the adult is chosen based on "next birthday" method. (i.e. the designated respondent is the person whose birthday comes next.)
 
 Sampling Strategy:
-To allow fair representation of music taste across different ages in GTA, this study employs a stratified, simple random sampling method, where the list is first divided into 5 age groups (18-24, 25-34, 45-54, 55-65, 65+), then within each stratum with list of addresses, perform simple random sampling for 30% of the total count in straum.
+To allow fair representation of music taste across different age groups in GTA, this study employs a stratified, simple random sampling method, where the list of address is first divided into neighborhood age profile from requested census data. Then, within each stratum with list of addresses, perform simple random sampling for 30% of the total count in straum. Adjusted weights and post-stratification will be implemented for each respondent, in which the weight depends on the probability of selection, and post-stratification corrects for the gap between neighborhood age profile and individual age.
 
 ```
 
 Your 5-10 question survey:
 ```
-1. In what year were you born? 
-(Input integer for year OR drop-down menu to select year of birth)
+1. In what year were you born? (Input integer for year OR drop-down menu to select year of birth)
+
+2. What is your gender? (Select one)
+• Woman / Man / Non-binary / I use a different term: [text box] / Prefer not to say
+
 
 2. In the past month, how many hours per week do you spend listening to music on average? (Choose one only.)
 None / <1 hour / 1-5 hours / 6-10 hours / 11-15 hours / 15-20 hours / >20 hours 
@@ -87,13 +90,13 @@ Strongly disagree / Disagree / Neutral / Agree / Strongly Agree
 5. How much do you like popular music from each decade? (Please select one best answer for each decade.)
 
 | Decade | Strongly dislike | Dislike | Neutral | Like | Strongly Like | Not Familiar |
-| ------ | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
-| 1970s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
-| 1980s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
-| 1990s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
-| 2000s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
-| 2010s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
-| 2020s  | ---------------- | ------- | ------- | ---- | ------------- | ------------ |
+| ------ | ---------------- | ------- | ------- | ----- | ------------- | ----------- |
+| 1970s  | -------O-------- | ---O--- | ---O--- | --O-- | ------O------ | -----O----- |
+| 1980s  | -------O-------- | ---O--- | ---O--- | --O-- | ------O------ | -----O----- |
+| 1990s  | -------O-------- | ---O--- | ---O--- | --O-- | ------O------ | -----O----- |
+| 2000s  | -------O-------- | ---O--- | ---O--- | --O-- | ------O------ | -----O----- |
+| 2010s  | -------O-------- | ---O--- | ---O--- | --O-- | ------O------ | -----O----- |
+| 2020s  | -------O-------- | ---O--- | ---O--- | --O-- | ------O------ | -----O----- |
 
 6. Consider when you were in high school years (around ages 14-18). How often did you listen to music that was popular at that time?
 Never / Rarely / Sometimes / Often / Very often
